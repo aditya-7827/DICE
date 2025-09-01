@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DICE</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="nav-in">
+      <a href="/"><img src="DICE.png" alt="" /></a>
+      <div class="theme">
+        <h4>Change theme</h4>
+      </div>
+    </div>
+  </nav>
+  <section class="allElems">
+    <header>
+      <!-- Video Background -->
+      <video autoplay muted loop playsinline id="bgVideo">
+        <source src="./bgvideo.mp4" type="video/mp4">
+      </video>
+    
+      <!-- Text Overlay -->
+      <div class="header1">
+        <h2 id="header1Date"></h2>
+        <h1 id="header1Time"></h1>
+        <h4>Delhi</h4>
+      </div>
+    </header>
+    <div class="allFeatures">
+      <div class="todo elem" id="0">
+        <a href="./todo.html"><img src="./todo.webp" alt="" /></a>
+      </div>
+      <div class="daily elem" id="1">
+        <a href="./dailyplanner.html"><img src="./dailyPlanner.jpg" alt="" /></a>
+      </div>
+      <div class="moti elem" id="2">
+        <a href="./motivation.html"><img src="./motivation.jpg" alt="" /></a>
+      </div>
+      <div class="pomo elem" id="3">
+        <a href="./pomo.html"><img src="./Pomodoro.jpeg" alt="" /></a>
+      </div>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
