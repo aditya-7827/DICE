@@ -275,6 +275,7 @@ section.allElems {
   font-size: 20px;
   font-weight: 600;
   cursor: pointer;
+  z-index: 10;
 }
 
 .back:active {
