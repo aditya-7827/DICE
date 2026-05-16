@@ -1,25 +1,45 @@
 (function initThemeToggle() {
-  const root = document.documentElement;
-  const btn = document.querySelector(".theme");
-  let darkMode = localStorage.getItem("theme") === "dark";
 
+  const body =
+    document.body;
+
+  const btn =
+    document.querySelector(".theme");
+
+  // Saved Theme
+  let darkMode =
+    localStorage.getItem("theme") === "dark";
+
+  // Apply Theme
   function applyTheme() {
+
     if (darkMode) {
-      root.style.setProperty("--pri", "#222222");
-      root.style.setProperty("--sec", "#f5f5f5");
+
+      body.classList.add("dark");
+
     } else {
-      root.style.setProperty("--pri", "#F5F5F5");
-      root.style.setProperty("--sec", "#444444");
+
+      body.classList.remove("dark");
+
     }
   }
 
+  // Toggle Theme
   btn.addEventListener("click", () => {
+
     darkMode = !darkMode;
-    localStorage.setItem("theme", darkMode ? "dark" : "light");
+
+    localStorage.setItem(
+      "theme",
+      darkMode ? "dark" : "light"
+    );
+
     applyTheme();
   });
 
+  // First Load
   applyTheme();
+
 })();
 function dailyPlanner() {
   var dayPlanner = document.querySelector(".day-planner");

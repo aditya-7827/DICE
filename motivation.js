@@ -23,18 +23,20 @@
 })();
 
 function motivationalQuote() {
-  var motivationQuoteContent = document.querySelector('.motivation-2 h1')
-  var motivationAuthor = document.querySelector('.motivation-3 h2')
+  var motivationQuoteContent = document.querySelector(".motivation-2 h1");
+  var motivationAuthor = document.querySelector(".motivation-3 h2");
 
   async function fetchQuote() {
-      let response = await fetch('https://quoteslate.vercel.app/api/quotes/random')
-      let data = await response.json()
+    let response = await fetch(
+      "https://quoteslate.vercel.app/api/quotes/random"
+    );
+    let data = await response.json();
 
-      motivationQuoteContent.innerHTML = data.quote
-      motivationAuthor.innerHTML = data.author
+    motivationQuoteContent.innerHTML = data.quote;
+    motivationAuthor.innerHTML = data.author;
   }
 
-  fetchQuote()
+  fetchQuote();
 }
 
-motivationalQuote()
+motivationalQuote();
